@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ari & Amri — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- COVER — 3D Islamic Maroon -->
+  <div id="cover" class="cover" role="dialog" aria-modal="true">
+    <div class="cover-bg" aria-hidden="true">
+      <img src="asset/mempelai.jpeg" alt="" loading="eager">
+      <div class="cover-bg-overlay"></div>
+    </div>
+    <div class="cover-arch" aria-hidden="true"></div>
+    <div class="cover-orn-tl" aria-hidden="true"><svg viewBox="0 0 140 140"><g fill="none" stroke="#e8d0a0" stroke-width="1.1" opacity="0.7"><path d="M8 28 Q28 6 52 22 Q38 42 14 38 Z"/><path d="M30 12 Q48 2 64 16 Q50 30 30 26 Z"/><circle cx="22" cy="52" r="2" fill="#e8d0a0" stroke="none" opacity="0.6"/><path d="M6 62 Q22 42 42 62 Q22 82 6 72 Z" opacity="0.5"/></g></svg></div>
+    <div class="cover-orn-br" aria-hidden="true"><svg viewBox="0 0 140 140"><g fill="none" stroke="#e8d0a0" stroke-width="1.1" opacity="0.7"><path d="M8 28 Q28 6 52 22 Q38 42 14 38 Z"/><path d="M30 12 Q48 2 64 16 Q50 30 30 26 Z"/><circle cx="22" cy="52" r="2" fill="#e8d0a0" stroke="none" opacity="0.6"/></g></svg></div>
+    <div class="cover-inner">
+      <p class="cover-eyebrow">The Wedding Of</p>
+      <h1 class="cover-names"><span>Ari</span><i>&</i><span>Amri</span></h1>
+      <div class="cover-divider" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+      <p class="cover-date">20 · 12 · 26</p>
+      <p class="cover-place">Dermaji, Lumbir, Banyumas · Purbayasa, Padamara, Purbalingga</p>
+      <div class="cover-guest">
+        <p class="to-label">Kepada Yth.</p>
+        <p class="to-name" id="guestName">Nama Tamu</p>
+        <p class="to-sub">Kami menantikan kehadiran Anda</p>
+      </div>
+      <button id="openBtn" class="btn btn-cover">Buka Undangan <span>→</span></button>
+      <p class="cover-hint">ketuk untuk membuka</p>
+    </div>
+  </div>
+
+  <button id="musicBtn" class="music-btn muted" aria-label="Toggle music">♫</button>
+  <audio id="bgMusic" loop preload="metadata" src="song.mp3"></audio>
+
+  <!-- PAGE -->
+  <div class="page">
+    <div class="floral-header" aria-hidden="true">
+      <svg viewBox="0 0 440 180" preserveAspectRatio="xMidYMin slice"><g opacity="0.14"><path d="M-10 20 Q30 -5 70 25 Q50 50 20 45 Q0 30 -10 20" fill="#c89a3a"/><path d="M40 10 Q75 0 100 20 Q85 40 55 35 Q40 25 40 10" fill="#7d2a24"/><path d="M320 5 Q360 -5 400 15 Q385 40 345 35 Q320 20 320 5" fill="#c89a3a"/><path d="M370 25 Q405 15 425 45 Q400 70 360 60 Q355 40 370 25" fill="#7d2a24"/></g></svg>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="asset/mempelai.jpeg" alt="" loading="eager">
+        <div class="hero-bg-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">The Wedding Of</p>
+        <h1 class="hero-names reveal d1"><span>Ari</span><em>&</em><span>Amri</span></h1>
+        <div class="leaf-ornament small reveal d2">✦</div>
+        <p class="hero-tagline reveal d2">Dengan memohon rahmat &amp; ridho Allah SWT,<br>kami mengundang Anda untuk hadir<br>dan memberi doa restu</p>
+        <p class="hero-date reveal d3">Minggu, 20 Desember 2026</p>
+        <p class="hero-place reveal d3">Dermaji, Lumbir, Banyumas · Purbayasa, Padamara, Purbalingga</p>
+      </div>
+      <p class="hero-scroll reveal d4" aria-hidden="true"><span>⌄</span><span class="scroll-text">gulir ke bawah</span></p>
+    </section>
+
+    <!-- QURAN -->
+    <section class="quran reveal" id="quran">
+      <figure class="quran-photo reveal">
+        <img src="asset/cover.jpeg" alt="Foto Ari dan Amri" loading="lazy">
+        <span class="quran-photo-frame" aria-hidden="true"></span>
+      </figure>
+      <p class="quran-love reveal d1">WE FOUND LOVE</p>
+      <span class="quran-badge">✦ Q.S Ar-Rum : 21</span>
+      <p class="quran-arab reveal d1">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p>
+      <p class="quran-trans reveal d2">“Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+      <p class="quran-ref reveal d3">— Q.S Ar-Rum : 21</p>
+    </section>
+
+    <!-- SALAM — Assalamualaikum seperti target -->
+    <section class="salam reveal" id="salam">
+      <p class="salam-arab reveal">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+      <h3 class="salam-title reveal d1">Assalamualaikum Warahmatullahi Wabarakatuh</h3>
+      <div class="salam-divider reveal d1" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+      <p class="salam-text reveal d2">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan putra-putri kami:</p>
+    </section>
+
+    <!-- COUPLE -->
+    <section class="couple reveal" id="couple">
+      <p class="eyebrow reveal">Mempelai</p>
+      <h2 class="section-title small reveal d1">Ari &amp; Amri</h2>
+      <div class="couple-grid">
+        <div class="couple-card reveal d1">
+          <div class="couple-photo"><img src="asset/mempelaipria.jpeg" alt="Amri" loading="lazy"></div>
+          <p class="couple-name">Amri</p>
+          <p class="couple-full">Agus Amri Abdulah</p>
+          <p class="couple-parents">Putra dari<br><strong>alm. Ismail & Ibu Rusmiati</strong></p>
+          <a class="couple-ig" href="https://www.instagram.com/amryabdulah/" target="_blank" rel="noopener noreferrer">@amryabdulah</a>
+        </div>
+        <div class="couple-amp reveal d2">— & —</div>
+        <div class="couple-card reveal d2">
+          <div class="couple-photo"><img src="asset/mempelaiwanita.jpeg" alt="Ari" loading="lazy"></div>
+          <p class="couple-name">Ari</p>
+          <p class="couple-full">Ari Nuryanti</p>
+          <p class="couple-parents">Putri dari<br><strong>Bapak Sohid Prasetyo & Ibu Sustirah</strong></p>
+          <a class="couple-ig" href="https://www.instagram.com/arinryn74/" target="_blank" rel="noopener noreferrer">@arinryn74</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN + STORY (maroon) -->
+    <div class="countdown-story">
+      <section class="countdown-band reveal">
+        <div class="countdown-inner">
+          <p class="eyebrow" style="color:var(--gold-light)">Menuju Hari Bahagia</p>
+          <div class="countdown" id="countdown">
+            <div class="cd-box reveal d1"><span class="cd-num" id="days">00</span><span class="cd-label">HARI</span></div>
+            <div class="cd-box reveal d2"><span class="cd-num" id="hours">00</span><span class="cd-label">JAM</span></div>
+            <div class="cd-box reveal d3"><span class="cd-num" id="minutes">00</span><span class="cd-label">MENIT</span></div>
+            <div class="cd-box reveal d4"><span class="cd-num" id="seconds">00</span><span class="cd-label">DETIK</span></div>
+          </div>
+          <p class="countdown-note reveal d2">Minggu, 20 Desember 2026 • 08.00 WIB</p>
+          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Ari+%26+Amri&dates=20261220/20261221&details=Akad+08.00+WIB+sampai+selesai&location=Dermaji+RT+05%2FRW+04%2C+Kec.+Lumbir%2C+Kab.+Banyumas" target="_blank" rel="noopener" class="btn btn-calendar reveal d3">Save The Date →</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- PHOTO HIGHLIGHT — arch maroon setelah Kisah Kami -->
+    <section class="photo-highlight reveal" id="photoHighlight" aria-label="Foto Ari & Amri">
+      <figure class="photo-highlight-frame reveal d1">
+        <div class="arch-inner slideshow"><img src="asset/cover.jpeg" class="slide active" alt="Ari dan Amri duduk" loading="eager"><img src="asset/mempelai.jpeg" class="slide" alt="Ari dan Amri berdiri" loading="eager"><img src="asset/mempelaipria.jpeg" class="slide" alt="Amri" loading="eager"><img src="asset/mempelaiwanita.jpeg" class="slide" alt="Ari" loading="eager"></div>
+      </figure>
+<div class="slide-dots reveal d2" aria-hidden="true"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      <div class="photo-highlight-caption reveal d2">
+        <span class="ph-names">Ari & Amri</span>
+        <span class="ph-divider" aria-hidden="true"></span>
+        <span class="ph-date">20.12.2026</span>
+      </div>
+    </section>
+
+    <!-- EVENTS 3 CARDS -->
+    <section class="events reveal" id="events">
+      <p class="eyebrow reveal">Rangkaian Acara</p>
+      <h2 class="section-title small reveal d1">Jadwal Hari H</h2>
+      <p class="schedule-pill reveal d1">Sabtu–Minggu, 19–20 Desember 2026 • Purbayasa RT 01/RW 02, Kec. Padamara, Kab. Purbalingga</p>
+      <div class="event-grid">
+        <div class="event-card reveal d1">
+          <div class="event-head">
+            <div class="event-icon">◈</div>
+            <div><div class="event-title">Akad Nikah</div><div class="event-date">Minggu, 20 Desember 2026 · 08.00 WIB — selesai · Kediaman mempelai wanita, Dermaji RT 05/RW 04, Kec. Lumbir, Kab. Banyumas</div></div>
+          </div>
+          <p class="event-desc">Dermaji RT 05/RW 04, Kec. Lumbir, Kab. Banyumas</p>
+          <div class="event-actions">
+            <a href="https://maps.app.goo.gl/LoSUm3i3PKNcxswE6?g_st=aw" target="_blank" rel="noopener" class="btn btn-sage">Open Maps →</a>
+            <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Akad+Ari+Amri&dates=20261220/20261221&details=Akad+08.00+WIB+sampai+selesai%3B+Dermaji+RT+05%2FRW+04%2C+Kec.+Lumbir%2C+Kab.+Banyumas&location=Dermaji+RT+05%2FRW+04%2C+Kec.+Lumbir%2C+Kab.+Banyumas" target="_blank" rel="noopener" class="btn btn-outline">Kalender</a>
+          </div>
+        </div>
+        <div class="event-card reveal d2">
+          <div class="event-head">
+            <div class="event-icon">❦</div>
+            <div><div class="event-title">Resepsi</div><div class="event-date">Sabtu–Minggu, 19–20 Desember 2026 · 08.00 WIB — selesai · Kediaman mempelai pria, Purbayasa RT 01/RW 02, Kec. Padamara, Kab. Purbalingga</div></div>
+          </div>
+          <p class="event-desc">Purbayasa RT 01/RW 02, Kec. Padamara, Kab. Purbalingga</p>
+          <div class="event-actions">
+            <a href="https://maps.app.goo.gl/LoSUm3i3PKNcxswE6?g_st=aw" target="_blank" rel="noopener" class="btn btn-sage">Open Maps →</a>
+            <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Resepsi+Ari+%26+Amri&dates=20261219/20261221&details=Resepsi+19%E2%80%9320+Desember%2C+08.00+WIB+sampai+selesai%3B+Purbayasa+RT+01%2FRW+02%2C+Kec.+Padamara%2C+Kab.+Purbalingga&location=Purbayasa+RT+01%2FRW+02%2C+Kec.+Padamara%2C+Kab.+Purbalingga" target="_blank" rel="noopener" class="btn btn-outline">Kalender</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR STORY TIMELINE -->
+
+    <!-- GIFT -->
+    <section class="gift reveal" id="gift">
+      <p class="eyebrow reveal">Tanda Kasih</p>
+      <h2 class="section-title small reveal d1">Wedding Gift</h2>
+      <p class="wishes-note reveal d1">Doa restu Anda sangat berarti. Jika ingin memberi tanda kasih secara cashless:</p>
+      <div class="gift-card reveal d2">
+        <div class="gift-head">
+          <div class="gift-icon" aria-hidden="true">✉</div>
+          <div><div class="gift-title">SeaBank</div><div class="gift-sub">a.n. Agus Amri Abdulah</div></div>
+        </div>
+        <div class="bank-row">
+          <div class="bank-logo">SEA</div>
+          <div class="bank-info"><div class="bank-no">901469198182</div><div class="bank-an">a.n. Agus Amri Abdulah</div></div>
+          <button class="btn-copy" type="button" data-copy-text="901469198182" aria-label="Salin nomor rekening SeaBank">Salin</button>
+        </div>
+      </div>
+    </section>
+    <!-- WISHES -->
+    <section class="wishes reveal" id="wishes">
+      <p class="eyebrow reveal">Doa & Harapan</p>
+      <h2 class="section-title small reveal d1">Ucapan untuk Ari & Amri</h2>
+      <p class="wishes-note reveal d1">Tulis doa terbaikmu — langsung tampil di bawah ♡</p>
+      <form id="wishes-form" class="wishes-form reveal d2">
+        <input type="text" id="wName" placeholder="Nama kamu" required maxlength="30">
+        <textarea id="wMessage" rows="3" placeholder="Ucapan & doa..." required maxlength="200"></textarea>
+        <button type="submit" class="btn btn-sage btn-full">Kirim Ucapan ♡</button>
+        <p id="wishes-status" class="form-status"></p>
+      </form>
+      <ul id="wishes-list" class="wishes-list reveal d3"></ul>
+      <p id="wishes-empty" class="wishes-empty reveal d3">Belum ada ucapan — jadi yang pertama ♡</p>
+    </section>
+
+    <div class="floral-divider thankyou-divider" aria-hidden="true"><span></span></div>
+
+    <!-- THANK YOU -->
+    <section class="thankyou reveal" id="thankyou">
+      <div class="thankyou-bg" aria-hidden="true">
+        <img src="asset/mempelai.jpeg" alt="" loading="lazy">
+        <div class="thankyou-bg-overlay"></div>
+      </div>
+      <div class="thankyou-inner">
+        <div class="leaf-ornament reveal">✦</div>
+        <h2 class="thankyou-title reveal d1">Terima Kasih</h2>
+        <p class="thankyou-text reveal d2">Terima kasih atas doa, restu, dan kehadiranmu di hari bahagia kami. Kehadiranmu adalah hadiah terindah yang akan selalu kami kenang. ♡</p>
+        <p class="thankyou-names reveal d3">Ari & Amri</p>
+        <p class="thankyou-date reveal d3">20 Desember 2026</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p class="footer-names">Ari & Amri</p>
+      <p class="footer-date">20 . 12 . 2026</p>
+      <p class="footer-copy">Dengan cinta ♡ #AriAmri</p>
+    </footer>
+  </div>
+
+  <div class="lightbox" id="lightbox"><button id="lbClose" class="lb-close">×</button><img id="lbImg" src="" alt=""></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
